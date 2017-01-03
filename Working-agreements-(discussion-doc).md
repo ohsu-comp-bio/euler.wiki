@@ -15,13 +15,13 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 
 * We subscribe to the principles outlined in the [agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html)
   * Of these, we focus on 'Working software is the primary measure of progress' as a primary driver
-  * The sprint and demo plans accompanying each sprint are the primary reference of planning documentation and face to face meetings.   We as a team agree to follow the working agreements below and plan using the sprint planning meetings, demos, retrospectives and Jira tracking.  
+  * The sprint and demo plans accompanying each sprint are the primary reference of planning documentation and face to face meetings.
   * Simplicity – the maximization of use of pre-existing work – is essential. Focus on high value activities, maximize leverage of 'prior art' such as open source software and existing services
 
 
 
 * We believe in in the value of planning collectively as a team
-
+   * We as a team agree to follow the working agreements below and plan using the sprint planning meetings, demos, retrospectives and Jira tracking.  
 
 ## Working agreements
 
