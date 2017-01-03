@@ -66,15 +66,17 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * Jira updated
 
 
-
-
 ### Show respect
 
-* Support one another...don't blind-side one another in public.
-* Provide one another with a safe place...honor confidentiality.
-* Show up to meetings on time...and if you're running late, call.
-* Maintain professionalism...especially with clients / learners.
-* Everyone comes prepared... having read papers/code/doc
+* Meetings
+  * be on time
+  * have an agenda
+  * make commitments as a team
+  * don’t interrupt
+  * no personal attacks
+  * support one another
+  * provide one another with a safe place
+  * everyone comes prepared... having read papers/code/doc
 
 ### Be transparent
 
