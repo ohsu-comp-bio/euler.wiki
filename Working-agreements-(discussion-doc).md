@@ -29,7 +29,7 @@ These values are built on two core ideas:
 * Celebrate successes...demo day party?
 * Have fun
 
-### Value
+### Value Creation
 
 * Classic agile values
   * Individuals and interactions over processes and tools.
