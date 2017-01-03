@@ -63,16 +63,20 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 
 ### Definition: Ready to work
 
-* Story defined and written
-* Data is available and scrubbed
-* Story traceable to source document (where appropriate)
-* Acceptance criteria defined
-* Dependencies identified
-* Size estimated by team
-* User experience included (where appropriate)
-* Performance criteria identified (where appropriate)
-* Person who will accept the user story is identified
-* Team has a good idea about how to demo the user story
+* Stories
+  * Story defined and written
+  * Data is available and scrubbed
+  * Person who will accept the user story is identified
+  * Acceptance criteria defined (where appropriate)
+  * Team has a good idea about how to demo the user story
+* Organization
+  * Story traceable to source document (where appropriate)
+  * Dependencies identified
+  * Size estimated by team
+* Other
+  * User experience included (where appropriate)
+  * Performance criteria identified (where appropriate)
+
 
 
 ### Definition: Definition of Done
