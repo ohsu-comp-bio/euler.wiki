@@ -70,7 +70,7 @@ Producing an evolutionary prototype means that you design, implement, and test a
 
 * Meetings
   * be on time
-  * have an agenda
+  * have an agenda and materials (paper/code/doc)
   * make commitments as a team
   * don’t interrupt
   * no personal attacks
