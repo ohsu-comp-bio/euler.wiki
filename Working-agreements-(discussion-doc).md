@@ -16,10 +16,10 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 * We subscribe to the principles outlined in the [agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html)
   * Of these, we focus on 'Working software is the primary measure of progress' as a primary driver
   * The sprint and demo plans accompanying each sprint are the primary reference of planning documentation and face to face meetings  
+  * Simplicity – the art of maximizing the amount of work not done – is essential. Focus on high value activities, maximize leverage of 'prior art' such as open source software and existing services
 
 
 * We believe in in the value of planning collectively as a team
-* Simplicity – the art of maximizing the amount of work not done – is essential. Focus on high value activities, maximize leverage of 'prior art'
 
 
 ## Working agreements
