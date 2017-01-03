@@ -78,6 +78,15 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * provide one another with a safe place
   * everyone comes prepared... having read papers/code/doc
 
+* //TODO GM
+
+* Respond to requests 
+  * Sprint planning: product owner + scrum master sign off within 2 days
+  * Pull Requests: developer within 2 days
+  * Retrospective: product owner + scrum master sign off within 5 days
+  * Blockers: scrum master report (not necessarily resolution) within 2 days
+
+
 ### Be transparent
 
 * No hidden agendas...During planning as developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) [Cherry picking](https://sites.google.com/site/agilepatterns/home/cherry-picking) anti pattern avoided 
