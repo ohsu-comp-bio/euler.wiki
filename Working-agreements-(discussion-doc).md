@@ -9,7 +9,7 @@ Our values are built on fundamental ideas:
 * VALUE CREATION
 * CONTINUOUS IMPROVEMENT
 
-These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](link goes here)
+These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](https://ohsu.app.box.com/files/0/f/11128796646/1/f_104761592973).
 
 ## Principles
 -----
