@@ -1,0 +1,101 @@
+# Working agreements
+
+## Values
+
+
+These values are built on two core ideas:
+
+* RESPECT FOR PEOPLE
+* VALUE CREATION
+* CONTINUOUS IMPROVEMENT
+
+
+### Show respect
+
+* Support one another...don't blind-side one another in public.
+* Provide one another with a safe place...honor confidentiality.
+* Show up to meetings on time...and if you're running late, call.
+* Maintain professionalism...especially with clients / learners.
+* Everyone comes prepared... having read papers/code/doc
+
+### Be transparent
+
+* No hidden agendas...During planning as developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) [Cherry picking](https://sites.google.com/site/agilepatterns/home/cherry-picking) anti pattern avoided 
+
+* Get to the point...don't beat around the bush.
+
+### Stay positive
+
+* Celebrate successes...demo day party?
+* Have fun
+
+### Value
+
+* Classic agile values
+  * Individuals and interactions over processes and tools.
+  * Working software over comprehensive documentation.
+  * Customer collaboration over contract negotiation.
+  * Responding to change over following a plan.
+
+* Never mistake your own needs for those of your customers
+* Use personas as a safeguard – you may eliminate many useless features
+* Always ask – where is the business & user value in that? and how do we test it?
+* If you don’t have access to real users, make assumptions and be reasonable (but try to get as close to them as possible)
+
+
+
+## Principles
+-----
+
+* We believe in in the value of planning collectively as a team
+* Simplicity – the art of maximizing the amount of work not done – is essential. Focus on high value activities, maximize leverage of 'prior art'
+
+
+## Working agreements
+
+### Planning
+
+* Product Owner respects teams estimates coming out of release planning / sprint planning
+* Product Owner keeps the backlog up to date.
+* Team contributes to product backlog in advance of planning sessions.
+* We use the retrospective to continually inspect, adapt, and therefore improve our work together.
+
+### Daily
+* Product Owner is responsive to team requests for information
+* Team will close higher priority stories first.  To do so, we limit the number of stories in progress at any one time.  NOTE: Rule of thumb is to put as many people on the highest priority story that is still efficient.
+* Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
+* All agile ceremonies are time boxed. This means that they start on time and end on time.
+
+### Definition: Ready to work
+
+* Story defined and written
+* Data is available and scrubbed
+* Story traceable to source document (where appropriate)
+* Acceptance criteria defined
+* Dependencies identified
+* Size estimated by team
+* User experience included (where appropriate)
+* Performance criteria identified (where appropriate)
+* Person who will accept the user story is identified
+* Team has a good idea about how to demo the user story
+
+
+### Definition: Definition of Done
+
+* `Design:`
+A much more formal and organized way of doing building functional prototypes early on.  An executable architecture is a partial implementation of the system, built to `demonstrate that the architectural design will support the key functionality`. Even more important, it demonstrates that the design will meet requirements for performance, throughput, capacity, reliability, scalability, and other "-ilities." Establishing an executable architecture allows you to build all the system's functional capability on a solid foundation during later phases, without fear of breakage. The executable architecture is an evolutionary prototype, intended to retain proven features and those with a high probability of satisfying system requirements when the architecture is mature. In other words, these features will be part of the deliverable system. In contrast to the functional prototype, the evolutionary prototype covers the full breadth of architectural issues.
+Producing an evolutionary prototype means that you design, implement, and test a skeleton structure, or architecture, of the system. The functionality at the application level will not be complete, but as most interfaces between the building blocks are implemented, you can (and should) compile and test the architecture to some extent. Conduct initial load and performance tests. This prototype also reflects your critical design decisions, including choices about technologies, main components, and their interfaces; it is built after you have assessed buy versus build options and after you have designed and implemented architectural mechanisms and patterns.
+[IBM](http://www.ibm.com/developerworks/rational/library/4243.html#N10093)
+
+* `Build:`
+  * Code produced (all ‘to do’ items in code completed)
+  * Code commented, checked in and run against current version in source control
+  * Peer reviewed (or produced with pair programming) and meeting development standards
+  * Builds without errors
+  * Unit tests written and passing
+  * Deployed to system test environment and passed system tests
+  * Any build/deployment/configuration changes implemented/documented/communicated
+  * Relevant documentation/diagrams produced and/or updated
+  * Functionality demo'd and accepted by product owner
+  * Jira updated
+
