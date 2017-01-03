@@ -27,39 +27,6 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 
 ## Working agreements
 
-### Show respect
-
-* Support one another...don't blind-side one another in public.
-* Provide one another with a safe place...honor confidentiality.
-* Show up to meetings on time...and if you're running late, call.
-* Maintain professionalism...especially with clients / learners.
-* Everyone comes prepared... having read papers/code/doc
-
-### Be transparent
-
-* No hidden agendas...During planning as developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) [Cherry picking](https://sites.google.com/site/agilepatterns/home/cherry-picking) anti pattern avoided 
-
-* Get to the point...don't beat around the bush.
-
-### Stay positive
-
-* Celebrate successes...demo day party?
-* Have fun
-
-
-
-### Planning
-
-* Product Owner respects teams estimates coming out of release planning / sprint planning
-* Product Owner keeps the backlog up to date.
-* Team contributes to product backlog in advance of planning sessions.
-* We use the retrospective to continually inspect, adapt, and therefore improve our work together.
-
-### Daily
-* Product Owner is responsive to team requests for information
-* Team will close higher priority stories first.  To do so, we limit the number of stories in progress at any one time.  NOTE: Rule of thumb is to put as many people on the highest priority story that is still efficient.
-* Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
-* All agile ceremonies are time boxed. This means that they start on time and end on time.
 
 ### Definition: Ready to work
 
@@ -97,4 +64,41 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * Relevant documentation/diagrams produced and/or updated
   * Functionality demo'd and accepted by product owner
   * Jira updated
+
+
+
+
+### Show respect
+
+* Support one another...don't blind-side one another in public.
+* Provide one another with a safe place...honor confidentiality.
+* Show up to meetings on time...and if you're running late, call.
+* Maintain professionalism...especially with clients / learners.
+* Everyone comes prepared... having read papers/code/doc
+
+### Be transparent
+
+* No hidden agendas...During planning as developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) [Cherry picking](https://sites.google.com/site/agilepatterns/home/cherry-picking) anti pattern avoided 
+
+* Get to the point...don't beat around the bush.
+
+### Stay positive
+
+* Celebrate successes...demo day party?
+* Have fun
+
+
+
+### Planning
+
+* Product Owner respects teams estimates coming out of release planning / sprint planning
+* Product Owner keeps the backlog up to date.
+* Team contributes to product backlog in advance of planning sessions.
+* We use the retrospective to continually inspect, adapt, and therefore improve our work together.
+
+### Daily
+* Product Owner is responsive to team requests for information
+* Team will close higher priority stories first.  To do so, we limit the number of stories in progress at any one time.  NOTE: Rule of thumb is to put as many people on the highest priority story that is still efficient.
+* Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
+* All agile ceremonies are time boxed. This means that they start on time and end on time.
 
