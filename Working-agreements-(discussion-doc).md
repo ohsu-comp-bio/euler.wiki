@@ -87,12 +87,6 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * Blockers: scrum master report (not necessarily resolution) within 2 subsequent business days
 
 
-### Be transparent
-
-* No hidden agendas...During planning as developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) [Cherry picking](https://sites.google.com/site/agilepatterns/home/cherry-picking) anti pattern avoided 
-
-* Get to the point...don't beat around the bush.
-
 ### Stay positive
 
 * Celebrate successes...demo day party?
@@ -105,6 +99,9 @@ Producing an evolutionary prototype means that you design, implement, and test a
 * Product Owner respects teams estimates coming out of release planning / sprint planning
 * Product Owner keeps the backlog up to date.
 * Team contributes to product backlog in advance of planning sessions.
+* During planning developers [sign up for tasks](https://www.agilealliance.org/glossary/sign-up-for-tasks/) emphasizing sprint completion and successful demo
+
+
 * We use the retrospective to continually inspect, adapt, and therefore improve our work together.
 
 ### Daily
