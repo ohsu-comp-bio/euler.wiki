@@ -31,21 +31,6 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 * Celebrate successes...demo day party?
 * Have fun
 
-### Value Creation
-
-* Classic agile values
-  * Individuals and interactions over processes and tools.
-  * Working software over comprehensive documentation.
-  * Customer collaboration over contract negotiation.
-  * Responding to change over following a plan.
-
-* Never mistake your own needs for those of your customers
-* Use personas as a safeguard – you may eliminate many useless features
-* Always ask – where is the business & user value in that? and how do we test it?
-* If you don’t have access to real users, make assumptions and be reasonable (but try to get as close to them as possible)
-
-
-
 ## Principles
 -----
 
