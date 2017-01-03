@@ -11,6 +11,14 @@ Our values are built on fundamental ideas:
 
 These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](link goes here)
 
+## Principles
+-----
+
+* We believe in in the value of planning collectively as a team
+* Simplicity – the art of maximizing the amount of work not done – is essential. Focus on high value activities, maximize leverage of 'prior art'
+
+
+## Working agreements
 
 ### Show respect
 
@@ -31,14 +39,7 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
 * Celebrate successes...demo day party?
 * Have fun
 
-## Principles
------
 
-* We believe in in the value of planning collectively as a team
-* Simplicity – the art of maximizing the amount of work not done – is essential. Focus on high value activities, maximize leverage of 'prior art'
-
-
-## Working agreements
 
 ### Planning
 
