@@ -81,10 +81,10 @@ Producing an evolutionary prototype means that you design, implement, and test a
 * //TODO GM
 
 * Respond to requests 
-  * Sprint planning: product owner + scrum master sign off within 2 days
-  * Pull Requests: developer within 2 days
-  * Retrospective: product owner + scrum master sign off within 5 days
-  * Blockers: scrum master report (not necessarily resolution) within 2 days
+  * Sprint planning: product owner + scrum master sign off within 2 subsequent business days
+  * Pull Requests: developer within 2 subsequent business days
+  * Retrospective: product owner + scrum master sign off within 5 subsequent business days
+  * Blockers: scrum master report (not necessarily resolution) within 2 subsequent business days
 
 
 ### Be transparent
