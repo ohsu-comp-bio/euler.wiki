@@ -12,7 +12,7 @@ Our values are built on fundamental ideas:
 These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](https://ohsu.app.box.com/files/0/f/11128796646/1/f_104761592973).
 
 ## Principles
------
+
 * We subscribe to the principles outlined in the [agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html)
   * Of these, we focus on 'Working software is the primary measure of progress' as a primary driver
   * The sprint and demo plans accompanying each sprint are the primary reference of planning documentation and face to face meetings  
