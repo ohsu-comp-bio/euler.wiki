@@ -17,6 +17,7 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
   * Of these, we focus on 'Working software is the primary measure of progress' as a primary driver
   * The sprint and demo plans accompanying each sprint are the primary reference of planning documentation and face to face meetings  
   * Simplicity – the maximization of use of pre-existing work – is essential. Focus on high value activities, maximize leverage of 'prior art' such as open source software and existing services
+  * We as a team agree to follow the working agreements below and plan using the sprint planning meetings, demos, retrospectives and Jira tracking.
 
 
 
