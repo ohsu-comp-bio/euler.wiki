@@ -3,11 +3,13 @@
 ## Values
 
 
-These values are built on two core ideas:
+Our values are built on fundamental ideas:
 
 * RESPECT FOR PEOPLE
 * VALUE CREATION
 * CONTINUOUS IMPROVEMENT
+
+These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](link goes here)
 
 
 ### Show respect
