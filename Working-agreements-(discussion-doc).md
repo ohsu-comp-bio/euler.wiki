@@ -5,7 +5,7 @@
 
 Our values are built on fundamental ideas:
 
-* RESPECT FOR PEOPLE, i.e. 'safety & making people awesome'
+* RESPECT FOR PEOPLE
 * VALUE CREATION, i.e. 'something I can sell'
 * CONTINUOUS IMPROVEMENT, i.e. 'experiment & learn rapidly'
 
