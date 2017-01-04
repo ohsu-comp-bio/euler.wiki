@@ -5,9 +5,9 @@
 
 Our values are built on fundamental ideas:
 
-* RESPECT FOR PEOPLE
+* RESPECT FOR PEOPLE, i.e. 'safety & making people awesome'
 * VALUE CREATION, i.e. 'something I can sell'
-* CONTINUOUS IMPROVEMENT
+* CONTINUOUS IMPROVEMENT, i.e. 'experiment & learn rapidly'
 
 These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 11](https://ohsu.app.box.com/files/0/f/11128796646/1/f_104761592973).
 
