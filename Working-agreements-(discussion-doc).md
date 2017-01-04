@@ -91,6 +91,7 @@ Producing an evolutionary prototype means that you design, implement, and test a
 
 * Celebrate successes...demo day party?
 * Have fun
+* Team members will address inefficiencies and intra team blockers directly, not waiting until retrospective to address
 
 
 
