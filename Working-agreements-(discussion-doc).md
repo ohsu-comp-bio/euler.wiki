@@ -6,10 +6,10 @@
 Our values are built on fundamental ideas:
 
 * RESPECT FOR PEOPLE
-* VALUE CREATION
+* VALUE CREATION, i.e. 'something I can sell'
 * CONTINUOUS IMPROVEMENT
 
-These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 12](https://ohsu.app.box.com/files/0/f/11128796646/1/f_104761592973).
+These are further refined in [the agile manifesto](http://www.ambysoft.com/essays/agileManifesto.html) and [Adam's 11](https://ohsu.app.box.com/files/0/f/11128796646/1/f_104761592973).
 
 ## Principles
 
@@ -78,7 +78,7 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * provide one another with a safe place
   * everyone comes prepared... having read papers/code/doc
 
-* //TODO GM
+* In the event of a disagreement between teammates, we agree to address them in a calm discussion with full participation from all teammates. 
 
 * Respond to requests 
   * Sprint planning: product owner + scrum master sign off within 2 subsequent business days
@@ -86,10 +86,18 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * Retrospective: product owner + scrum master sign off within 5 subsequent business days
   * Blockers: scrum master report (not necessarily resolution) within 2 subsequent business days
 
+### Promote Collaboration
+
+* During design stage, have mini tech talks between team members to promote group understanding/explain pull requests/address questions
+* Edit previous designs rather than drawing new ones and submit to a central location for simple access by all team members
+  * label each design iteration as 'deprecated', 'current', or 'proposed'
+  * there should only be one 'current' design at a time
+  * a 'proposed' design can not become the new 'current' without agreement from team
+* Team will have bi-weekly DMS stand-ups (Not the Intel ones)
 
 ### Stay positive
 
-* Celebrate successes...demo day party?
+* Celebrate successes...demo day party
 * Have fun
 * Team members will address inefficiencies and intra team blockers directly, not waiting until retrospective to address
 
@@ -110,4 +118,9 @@ Producing an evolutionary prototype means that you design, implement, and test a
 * Team will close higher priority stories first.  To do so, we limit the number of stories in progress at any one time.  NOTE: Rule of thumb is to put as many people on the highest priority story that is still efficient.
 * Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
 * All agile ceremonies are time boxed. This means that they start on time and end on time.
+* Team members commit to checking Jira at least once a day
+* Would love to have an agreed-upon location for documentation. Options: github wikis, ohsu box DMS folder. I don't really like the wikis option because there are many wikis vs. one DMS folder. Perhaps having a document in DMS folder with the links to any wiki sites we create, and a description of their content?
+
+### Interactions with other teams
+* // TO DO : We referenced needing working agreements with other teams on our retrospective
 
