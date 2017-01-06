@@ -16,4 +16,12 @@
 * (5) - The euler api component relies on keystone for identity and authorization decisions.
 
 
-##
+## more
+
+
+https://github.com/openstack/kolla
+https://github.com/ccollicutt/docker-swift-onlyone
+http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
+https://gist.github.com/briancline/8119051
+http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
+https://ask.openstack.org/en/question/97991/newton-not-a-valid-cloud-archive-name/
