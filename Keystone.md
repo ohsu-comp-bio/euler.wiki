@@ -1,4 +1,13 @@
 
+## introduction
+
+Previous DMS activities have struggled with a simple question.   'What projects does a user have access to?'  
+Keystone is a standalone service, typically deployed as part of open stack that addresses this question.
+Keystone provides many key functions, such as authenticating users and determining what resources users are authorized to access.
+
+This document introduces the keystone service and it's intended use within euler. 
+
+
 ## overview
 
 
@@ -20,8 +29,12 @@ Domain is a higher level concept that equates to a tenant (customer). Provides t
 ### project
 Project is an abstraction used by other OpenStack services to group and isolate resources (e.g., servers, images, etc.).  Projects define a boundary of cloud resources —a resource container in which users can get access to the services the cloud provides, such as virtual machines, storages, networks, and so on.
  
-### user, user groups
+### user 
 Users authenticate themselves to Keystone and obtain a token which they then use to access different services.  The token contains various information for a user to get permission to a project or domain.  Projects themselves don’t own Users, but Users or User Groups are given access to a Project using the concept of Role Assignments.
+
+### groups
+Represents a collection of users that are owned by a domain. A group role granted to a domain or project
+applies to all users in the group. Adding users to, or removing users from, a group respectively grants, or revokes, their role and authentication to the associated domain or project.
 
 ### role, role assignment
 Roles are used in Keystone to convey a sense of Authorization. An actor may have numerous roles on a target.
