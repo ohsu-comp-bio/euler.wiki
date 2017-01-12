@@ -35,6 +35,8 @@ In this case, in services/api/tests/integration/proxy_tests.py
 
 ## run test
 
+you will need a bash session in the container running the api
+
 ![image](https://cloud.githubusercontent.com/assets/47808/21908135/6b180b70-d8c7-11e6-80be-897f78915cf1.png)
 
 ## re-run all tests to ensure 100% coverage, and flake8 conformance
