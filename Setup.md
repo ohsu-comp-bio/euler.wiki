@@ -25,7 +25,7 @@ cd services/dcc-portal
 # setup branding
 cp CUSTOM_PATHS.js.example CUSTOM_PATHS.js
 cp CUSTOM_BRANDING.js.example CUSTOM_BRANDING.js
-# apply
+# patch webpack
 +++ b/dcc-portal-ui/config/webpack.config.prod.js
 @@ -3,8 +3,8 @@ var webpack = require('webpack');
  var HtmlWebpackPlugin = require('html-webpack-plugin');
