@@ -20,6 +20,37 @@ sudo sysctl -w vm.max_map_count=262144
 # ... (see euler README)
 
 
+# prepare node app for environment
+cd services/dcc-portal
+# setup branding
+cp CUSTOM_PATHS.js.example CUSTOM_PATHS.js
+cp CUSTOM_BRANDING.js.example CUSTOM_BRANDING.js
+# apply
++++ b/dcc-portal-ui/config/webpack.config.prod.js
+@@ -3,8 +3,8 @@ var webpack = require('webpack');
+ var HtmlWebpackPlugin = require('html-webpack-plugin');
+ var ExtractTextPlugin = require('extract-text-webpack-plugin');
+ var CopyWebpackPlugin = require('copy-webpack-plugin');
+-var paths = require('./ICGC_PATHS');
+-// var paths = require('./CUSTOM_PATHS');
++//var paths = require('./ICGC_PATHS');
++var paths = require('./CUSTOM_PATHS');
+
+ module.exports = {
+   bail: true,
+@@ -63,8 +63,8 @@ module.exports = {
+             },
+             {
+               search: '\<branding-settings\>\<\/branding-settings\>',
+-              replace: `<script>window.$ICGC_BRANDING = ${JSON.stringify(require('./ICGC_BRANDING.js'))}</script>`
+-//              replace: `<script>window.$ICGC_BRANDING = ${JSON.stringify(require('./CUSTOM_BRANDING.js'))}</script>`
++//              replace: `<script>window.$ICGC_BRANDING = ${JSON.stringify(require('./ICGC_BRANDING.js'))}</script>`
++              replace: `<script>window.$ICGC_BRANDING = ${JSON.stringify(require('./CUSTOM_BRANDING.js'))}</script>`
+             }
+           ]
+         }
+
+
 # start all
 docker-compose -f docker-compose.yml -f docker-compose-development.yml -f docker-compose-openstack.yml up
 
