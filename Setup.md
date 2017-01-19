@@ -60,3 +60,30 @@ docker-compose -f docker-compose.yml -f docker-compose-development.yml -f docker
 # run tests
 # exec api ... (see euler/services/api README)
 ```
+
+Jan-18 additional setup needed for certs
+```
+PORT=443 API_SOURCE=http://ip.or.url.to.api.server:port  npm start
+
++++ b/dcc-portal-ui/tasks/start.js
+@@ -13,6 +13,7 @@ var detect = require('./utils/detectPort');
+ var prompt = require('./utils/prompt');
+ // var config = require('../config/webpack.config.dev');
+ var config = require('../config/webpack.config.prod');
++var fs = require('fs');
+
+ // Tools like Cloud9 rely on this
+ var DEFAULT_PORT = process.env.PORT || 9000;
+@@ -174,6 +175,10 @@ function runDevServer(port) {
+         secure: false,
+       },
+     },
++    https: {
++      key: fs.readFileSync('../../../compbio-tls/wild.compbio.ohsu.edu.key'),
++      cert: fs.readFileSync('../../../compbio-tls/compbio_ohsu_edu_cert.cer'),
++    }
+   }).listen(port, (err, result) => {
+     if (err) {
+       return console.log(err);
+```
+
