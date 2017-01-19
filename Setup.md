@@ -32,7 +32,8 @@ docker-compose -f docker-compose.yml -f docker-compose-development.yml -f docker
 
 ```
 
-FYI.  these steps have been automated. see https://github.com/ohsu-computational-biology/euler/pull/10
+### FYI.  these steps have been automated.
+see https://github.com/ohsu-computational-biology/euler/pull/10
 
 ```
 
@@ -70,6 +71,7 @@ cp CUSTOM_BRANDING.js.example CUSTOM_BRANDING.js
 
 ```
 
+### automated
 Jan-18 additional setup needed for certs
 ```
 PORT=443 API_SOURCE=http://ip.or.url.to.api.server:port  npm start
