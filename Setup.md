@@ -1,3 +1,4 @@
+
 ```
 # ssh to target host ...
 
@@ -18,6 +19,22 @@ sudo sysctl -w vm.max_map_count=262144
 
 # setup .env file 
 # ... (see euler README)
+
+
+# start all
+docker-compose -f docker-compose.yml -f docker-compose-development.yml -f docker-compose-openstack.yml -f docker-compose-dcc.yml up
+
+# setup users in keystone
+# exec keystone ... (see euler/services/keystone README)
+
+# run tests
+# exec api ... (see euler/services/api README)
+
+```
+
+FYI.  these steps have been automated. see https://github.com/ohsu-computational-biology/euler/pull/10
+
+```
 
 
 # prepare node app for environment
@@ -51,14 +68,6 @@ cp CUSTOM_BRANDING.js.example CUSTOM_BRANDING.js
          }
 
 
-# start all
-docker-compose -f docker-compose.yml -f docker-compose-development.yml -f docker-compose-openstack.yml up
-
-# setup users in keystone
-# exec keystone ... (see euler/services/keystone README)
-
-# run tests
-# exec api ... (see euler/services/api README)
 ```
 
 Jan-18 additional setup needed for certs
