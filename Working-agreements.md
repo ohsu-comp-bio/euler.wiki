@@ -119,6 +119,7 @@ Producing an evolutionary prototype means that you design, implement, and test a
 * Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
 * All agile ceremonies are time boxed. This means that they start on time and end on time.
 * Team members commit to checking Jira at least once a day
+
 #### Documentation: _added after sprint1_
   * [business value roadmap](https://github.com/ohsu-computational-biology/euler/wiki/Business-Value-Roadmap)
   * [project wide, permanent documentation](https://github.com/ohsu-computational-biology/euler/tree/master/docs)
@@ -130,9 +131,9 @@ Producing an evolutionary prototype means that you design, implement, and test a
   * Sprint planning & estimation drives team commitment. "Can we commit?" means all issues have been discussed.
   * Blockers raised within 24 hours 
   * Stories/Tasks are labeled as in-progress when they commence and are actively worked
-
+  * euler team will have separate standup twice weekly
 
 
 ### Interactions with other teams
-* // TO DO : We referenced needing working agreements with other teams on our retrospective
+  * Other teams & individuals will be invited to planning and demos
 
