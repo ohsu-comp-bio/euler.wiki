@@ -119,7 +119,19 @@ Producing an evolutionary prototype means that you design, implement, and test a
 * Team members use information radiators (sprint burndown?) to help determine whether we're on track with commitment.
 * All agile ceremonies are time boxed. This means that they start on time and end on time.
 * Team members commit to checking Jira at least once a day
-* Would love to have an agreed-upon location for documentation. Options: github wikis, ohsu box DMS folder. I don't really like the wikis option because there are many wikis vs. one DMS folder. Perhaps having a document in DMS folder with the links to any wiki sites we create, and a description of their content?
+#### Documentation: _added after sprint1_
+  * [business value roadmap](https://github.com/ohsu-computational-biology/euler/wiki/Business-Value-Roadmap)
+  * [project wide, permanent documentation](https://github.com/ohsu-computational-biology/euler/tree/master/docs)
+  * [discussion documents](https://github.com/ohsu-computational-biology/euler/wiki)
+  * [sprint ceremony notes](https://ohsu.app.box.com/files/0/f/14900409642/Sprint_Tracking)
+  * [agile scrum board](https://ohsucompbio.atlassian.net/secure/RapidBoard.jspa?rapidView=46&view=planning&epics=visible)
+
+#### Fundamental Best Practices: _added after sprint1_
+  * Sprint planning & estimation drives team commitment. "Can we commit?" means all issues have been discussed.
+  * Blockers raised within 24 hours 
+  * Stories/Tasks are labeled as in-progress when they commence and are actively worked
+
+
 
 ### Interactions with other teams
 * // TO DO : We referenced needing working agreements with other teams on our retrospective
