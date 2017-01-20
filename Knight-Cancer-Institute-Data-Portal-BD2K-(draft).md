@@ -30,6 +30,12 @@ Mapping out for this step can be driven by a set of questions. For example, the 
 * Analyze the situation to establish causality
 * Propose countermeasures
 * Prescribe an action plan for getting it done
+
+Point of Cause, Setting Target (PLAN)
+Containment (PLAN)
+Cause and Effect, Ishikawa (PLAN)
+Follow Up Action, Corrective Actions (DO)
+
 ```
 Desired outcome:
 * Infrastructure for hosting and sharing well-curated data in standard formats allowing integration with public data.
@@ -53,10 +59,6 @@ Action plan:
 ```
 outline:
 The success criteria are management tests that describe effects outside of the solution itself.
-Point of Cause, Setting Target (PLAN)
-Containment (PLAN)
-Cause and Effect, Ishikawa (PLAN)
-Follow Up Action, Corrective Actions (DO)
 Effect Confirmation (CHECK)
 Share the successfully implemented actions (ACT)
 * Map out the follow-up process
@@ -67,13 +69,12 @@ Effect Confirmation:
   * usage analytics 
   * survey ohsu users 
   * survey bd2k users
-* collaboration
+
+Collaboration:
   * feedback to oicr
-* future roadmap
+  * future roadmap
   * integrations TESS, CCC, BMEG
   * oicr roadmap
  
-
-
 
 
