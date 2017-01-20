@@ -52,6 +52,8 @@ Action plan:
   3. Development of introductory materials & presentations (repurpose OICR materials?)
   4. Implementation of a secure portal, available to users identified in (i). 
 
+### Discussion documents
+
 `Project Flow`
 ![image](https://cloud.githubusercontent.com/assets/47808/22167998/aa5d89c4-df1e-11e6-9105-22e844ae6858.png)
 
