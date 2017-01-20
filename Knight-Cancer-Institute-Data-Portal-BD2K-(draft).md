@@ -54,6 +54,8 @@ Action plan:
 
 ![image](https://cloud.githubusercontent.com/assets/47808/22167998/aa5d89c4-df1e-11e6-9105-22e844ae6858.png)
 
+![image](https://cloud.githubusercontent.com/assets/47808/22168592/7ce63f32-df22-11e6-9ef4-e6523f882063.png)
+
 ## 3.	Success Criteria: 
 
 ```
