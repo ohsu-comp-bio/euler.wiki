@@ -68,14 +68,14 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 
 Keystone is a service in Euler and lives under the `services` directory of the Euler project. A Dockerfile there sets up a keystone container, and provisions the controller node inside the container by running the `bootstrap.sh` script. 
 
-The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain. The repository contains three such configuration files: 
+The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain we intend to set up. The repository contains three such configuration files: 
 * keystone.conf (validate against keystone's internal SQL db)
-* keystone.ohsu.conf (validate against pre-existing OHSU LDAP systems)
+* keystone.ohsu.conf (validate against pre-existing OHSU LDAP system)
 * keystone.forumsys.conf (validate against public LDAP system for proof of concept)
 
 These conf files contain the requisite information for keystone to validate users against their pre-existing memberships in LDAP systems, or create new users in keystone's internal SQL database (as shown in `Keystone implementation` above). 
 
-## Euler's keystone implementation walk-through
+### Euler's keystone implementation walk-through
 
 To spin up Euler's keystone implementation, first `git clone https://github.com/ohsu-computational-biology/euler.git` and then launch it with `docker-compose -f docker-compose-openstack.yml`.
 
