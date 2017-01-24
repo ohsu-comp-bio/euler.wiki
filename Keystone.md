@@ -114,7 +114,7 @@ os user create --password password  --domain testing test_user
 os role add --project brca --user test_user --user-domain testing  member
 ```
 
-the `member role` already exists and does not need to be created again, but the user must be created in keystone's SQL db before it can be given access to a project.
+The `member role` already exists and does not need to be created again, but the user must be created in keystone's SQL db before it can be given access to a project.
 
 To see all assignments, `os role assignment list  --name`.
 
