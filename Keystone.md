@@ -62,6 +62,64 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 * (4) - An authenticated user, using the either the portal or a command line tool, queries for resources or metadata.   The euler api component filters and redacts those calls.  `//todo`
 * (5) - The euler api component relies on keystone for identity and authorization decisions.
 
+## Keystone setup in Euler
+
+### files
+
+Keystone is a service in Euler, both literally and figuratively. Keystone lives under the `services` directory of the Euler project. A Dockerfile there sets up a keystone container, and provisions the controller node inside the container by running the `bootstrap.sh` script. 
+
+The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain. The repository contains three such configuration files: 
+* keystone.conf (validate against keystone's internal SQL db)
+* keystone.ohsu.conf (validate against pre-existing OHSU LDAP systems)
+* keystone.forumsys.conf (validate against public LDAP system for proof of concept)
+
+These conf files contain the requisite information for keystone to validate users against their pre-existing memberships in LDAP systems, or create new users in keystone's internal SQL database (as shown in `Keystone implementation` above). 
+
+## Euler's keystone implementation walk-through
+
+To spin up Euler's keystone implementation, first `git clone https://github.com/ohsu-computational-biology/euler.git` and then launch it with `docker-compose -f docker-compose-openstack.yml`.
+
+Once the container builds, exec into it with `docker exec -it keystone bash`. Then we will need to `source ~/openrc` to give keystone our admin token, so that we can make changes to the implementation. 
+
+To start, keystone has no domains, even though we have told it with our conf files where it can communicate with outside LDAPs. Just because it knows what to talk to doesn't mean it knows what to do with that information. So we need to tell it to make domains (explained above) for each LDAP we told it to talk to. 
+```
+os  domain  create forumsys
+os  domain  create ohsu
+os  domain  create testing
+```
+
+Now exit the container, stop it, and restart it so keystone can reboot and complete those LDAP connections. 
+
+Once that is done, we can now authenticate against the LDAPs in our confs, ~almost~. We also need to tell keystone about any projects we want to give access to. Exec back into the container and try creating some projects.
+
+```
+os  project  create ccc
+os  project  create baml --parent ccc
+os  project  create brca --parent ccc
+```
+
+Now we can authenticate against keystone and we have projects of information and files we can access, but we need a way to connect those pieces: roles and role assignments. 
+
+```
+os role create member
+os role add --project ccc --user <any ohsu user> --user-domain ohsu  member
+```
+
+These commands tell keystone to create a new type of role (to start with there is only admin) called member, access OHSU LDAP for information about <any ohsu user> and give <any ohsu user> member access to the ccc project. `member` is important here because it matches `group_member_attribute=member` in the OHSU LDAP configuration. This tells keystone what the role `member` means, and now gives <any ohsu user> `member` access. 
+
+LDAP project/role assignment is different from internal keystone project/role assignment. User `<any ohsu user>` already existed in the OHSU LDAP system and does not need to be created in keystone. A similar role assignment that does not use LDAP is:
+
+```
+os user create --password password  --domain testing test_user
+os role add --project brca --user test_user --user-domain testing  member
+```
+
+the `member role` already exists and does not need to be created again, but the user must be created in keystone's SQL db before it can be given access to a project.
+
+To see all assignments, `os role assignment list  --name`.
+
+Further demo information [here](https://github.com/ohsu-computational-biology/euler/blob/master/services/keystone/README.md).
+
 
 ## Additional Reading
 
