@@ -71,6 +71,8 @@ http://profsandhu.com/confrnc/misconf/p131-zhang.pdf
 Installing swift
 https://github.com/openstack/kolla
 https://github.com/ccollicutt/docker-swift-onlyone
+
+Installing the controller node
 http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
 https://gist.github.com/briancline/8119051
 http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
