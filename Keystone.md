@@ -66,7 +66,7 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 
 ### files
 
-Keystone is a service in Euler, both literally and figuratively. Keystone lives under the `services` directory of the Euler project. A Dockerfile there sets up a keystone container, and provisions the controller node inside the container by running the `bootstrap.sh` script. 
+Keystone is a service in Euler and lives under the `services` directory of the Euler project. A Dockerfile there sets up a keystone container, and provisions the controller node inside the container by running the `bootstrap.sh` script. 
 
 The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain. The repository contains three such configuration files: 
 * keystone.conf (validate against keystone's internal SQL db)
