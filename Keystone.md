@@ -1,5 +1,5 @@
 
-## introduction
+## Introduction
 
 Previous DMS activities have struggled with a simple question.   'What projects does a user have access to?'  
 Keystone is a standalone service, typically deployed as part of open stack that addresses this question.
@@ -8,7 +8,7 @@ Keystone provides many key functions, such as authenticating users and determini
 This document introduces the keystone service and it's intended use within euler. 
 
 
-## overview
+## Overview
 
 
 Keystone is an OpenStack service that provides API client authentication, service discovery, and distributed multi-tenant authorization by implementing [OpenStack’s Identity API](http://developer.openstack.org/api-ref/identity/v3) and providing a [command line interface](http://docs.openstack.org/admin-guide/cli-manage-projects-users-and-roles.html).
@@ -17,7 +17,7 @@ Keystone is an OpenStack service that provides API client authentication, servic
 
 [more](http://docs.openstack.org/security-guide/identity.html)
 
-## data model
+## OpenStack model
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21735135/588fafd0-d41c-11e6-9801-0b528079259f.png)
 
@@ -47,11 +47,11 @@ A role assignment is a ternary (or triple): the combination of an actor, a targe
 Tokens are like sessions/subjects acting on behalf of users. Basically, a token provide a stricter scope for a user. In order for a user to call any OpenStack API they need to (a) prove who they are, and (b) that they should be allowed to call the API in question. The way they achieve that is by passing an OpenStack token into the API call—and Keystone is the OpenStack service responsible for generating these tokens.   For example, if a user is assigned to two different projects ‘project1’ and ‘project2’, in a token a user can choose which project to work on. Similarly, token also provide scope for domains. Usually, a token can either be scoped for a project or a domain but not both.  
 
 
-## implementation
+## Implementation
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21735200/b69fdd20-d41c-11e6-8509-e197707d7d62.png)
 
-## data flows
+## Data flows
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21244620/5984d082-c2d3-11e6-8576-397a419409ec.png)
 
@@ -63,13 +63,17 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 * (5) - The euler api component relies on keystone for identity and authorization decisions.
 
 
-## more
+## Additional Reading
 
+Overview of OpenStack set-up/design
 http://profsandhu.com/confrnc/misconf/p131-zhang.pdf
 
+Installing swift
 https://github.com/openstack/kolla
 https://github.com/ccollicutt/docker-swift-onlyone
 http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
 https://gist.github.com/briancline/8119051
 http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
+
+Potential debugging help
 https://ask.openstack.org/en/question/97991/newton-not-a-valid-cloud-archive-name/
