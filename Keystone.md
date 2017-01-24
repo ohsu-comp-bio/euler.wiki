@@ -17,7 +17,7 @@ Keystone is an OpenStack service that provides API client authentication, servic
 
 [more](http://docs.openstack.org/security-guide/identity.html)
 
-## OpenStack model
+## Keystone model
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21735135/588fafd0-d41c-11e6-9801-0b528079259f.png)
 
