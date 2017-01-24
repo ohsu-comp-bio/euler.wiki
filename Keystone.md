@@ -66,16 +66,16 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 ## Additional Reading
 
 Overview of OpenStack set-up/design
-http://profsandhu.com/confrnc/misconf/p131-zhang.pdf
+* http://profsandhu.com/confrnc/misconf/p131-zhang.pdf
 
 Installing swift
-https://github.com/openstack/kolla
-https://github.com/ccollicutt/docker-swift-onlyone
+* https://github.com/openstack/kolla
+* https://github.com/ccollicutt/docker-swift-onlyone
+* https://gist.github.com/briancline/8119051
 
 Installing the controller node
-http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
-https://gist.github.com/briancline/8119051
-http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
+* http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
+* http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
 
 Potential debugging help
-https://ask.openstack.org/en/question/97991/newton-not-a-valid-cloud-archive-name/
+* https://ask.openstack.org/en/question/97991/newton-not-a-valid-cloud-archive-name/
