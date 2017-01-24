@@ -51,7 +51,7 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21735200/b69fdd20-d41c-11e6-8509-e197707d7d62.png)
 
-## Data flows
+## Euler data flows
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21244620/5984d082-c2d3-11e6-8576-397a419409ec.png)
 
@@ -68,14 +68,16 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 Overview of OpenStack set-up/design
 * http://profsandhu.com/confrnc/misconf/p131-zhang.pdf
 
-Installing swift
+Installing OpenStack
 * https://github.com/openstack/kolla
+* http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
+
+Installing swift
 * https://github.com/ccollicutt/docker-swift-onlyone
 * https://gist.github.com/briancline/8119051
 
 Installing the controller node
 * http://docs.openstack.org/mitaka/install-guide-ubuntu/swift-controller-install.html
-* http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html
 
 Potential debugging help
 * https://ask.openstack.org/en/question/97991/newton-not-a-valid-cloud-archive-name/
