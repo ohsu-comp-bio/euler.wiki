@@ -90,7 +90,7 @@ os  domain  create testing
 
 Now exit the container, stop it, and restart it so keystone can reboot and complete those LDAP connections. 
 
-Once that is done, we can now authenticate against the LDAPs in our confs, ~almost~. We also need to tell keystone about any projects we want to give access to. Exec back into the container and try creating some projects.
+Once that is done, we can *almost* authenticate against the LDAPs in our confs. We also need to tell keystone about any projects we want to be able to give access to. Exec back into the container and try creating some projects.
 
 ```
 os  project  create ccc
@@ -98,14 +98,14 @@ os  project  create baml --parent ccc
 os  project  create brca --parent ccc
 ```
 
-Now we can authenticate against keystone and we have projects of information and files we can access, but we need a way to connect those pieces: roles and role assignments. 
+So we have keystone authentication and projects we can access, but we need a way to connect those pieces. This is where roles and role assignments come in. 
 
 ```
 os role create member
 os role add --project ccc --user <any ohsu user> --user-domain ohsu  member
 ```
 
-These commands tell keystone to create a new type of role (to start with there is only admin) called member, access OHSU LDAP for information about <any ohsu user> and give <any ohsu user> member access to the ccc project. `member` is important here because it matches `group_member_attribute=member` in the OHSU LDAP configuration. This tells keystone what the role `member` means, and now gives <any ohsu user> `member` access. 
+These commands tell keystone to create a new type of role (to start with there is only admin) called member, access OHSU LDAP for information about `<any ohsu user>` and give `<any ohsu user>` member access to the ccc project. `member` is important here because it matches `group_member_attribute=member` in the OHSU LDAP configuration. This tells keystone what the role `member` means, and now gives <any ohsu user> `member` access. 
 
 LDAP project/role assignment is different from internal keystone project/role assignment. User `<any ohsu user>` already existed in the OHSU LDAP system and does not need to be created in keystone. A similar role assignment that does not use LDAP is:
 
