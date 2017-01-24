@@ -68,20 +68,20 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 
 Keystone is a service in Euler and lives under the `services` directory of the Euler project. A Dockerfile there sets up a keystone container, and provisions the controller node inside the container by running the `bootstrap.sh` script. 
 
-The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain we intend to set up. The repository contains three such configuration files: 
-* keystone.conf (validate against keystone's internal SQL db)
-* keystone.ohsu.conf (validate against pre-existing OHSU LDAP system)
-* keystone.forumsys.conf (validate against public LDAP system for proof of concept)
+The `bootstrap.sh` script is also responsible for directing keystone's attention to the configuration files for each domain (see above) we intend to set up. The repository contains three such configuration files: 
+* `keystone.conf` (validate against keystone's internal SQL db)
+* `keystone.ohsu.conf` (validate against pre-existing OHSU LDAP system)
+* `keystone.forumsys.conf` (validate against public LDAP system for proof of concept)
 
-These conf files contain the requisite information for keystone to validate users against their pre-existing memberships in LDAP systems, or create new users in keystone's internal SQL database (as shown in `Keystone implementation` above). 
+These conf files contain the requisite information for keystone to validate users against their pre-existing memberships in LDAP systems, or create new users in keystone's internal SQL database (as shown in "Keystone implementation" above). 
 
-### Euler's keystone implementation walk-through
+### Euler's keystone walk-through
 
 To spin up Euler's keystone implementation, first `git clone https://github.com/ohsu-computational-biology/euler.git` and then launch it with `docker-compose -f docker-compose-openstack.yml`.
 
 Once the container builds, exec into it with `docker exec -it keystone bash`. Then we will need to `source ~/openrc` to give keystone our admin token, so that we can make changes to the implementation. 
 
-To start, keystone has no domains, even though we have told it with our conf files where it can communicate with outside LDAPs. Just because it knows what to talk to doesn't mean it knows what to do with that information. So we need to tell it to make domains (explained above) for each LDAP we told it to talk to. 
+To start, keystone has no domains, even though we have told it with our conf files where it can communicate with outside LDAPs. Keystone does not automate domain setup; it requires an admin to do it. So we need to tell it to make domains for each LDAP system, and other domain we wish to create in Keystone's SQL db.
 ```
 os  domain  create forumsys
 os  domain  create ohsu
