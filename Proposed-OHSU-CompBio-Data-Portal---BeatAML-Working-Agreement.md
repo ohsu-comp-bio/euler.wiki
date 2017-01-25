@@ -1,6 +1,8 @@
 ## Introduction
 
-In order to ensure safe distribution and use of the BeatAML data via the OHSU CompBio Data Portal, we require a set of working agreements that define how and where the BeatAML data used in the Portal will be stored and managed, and a set of requirements as to how authorization to access BeatAML data in the OHSU CompBio Data Portal will be managed. 
+In order to ensure safe distribution and use of the BeatAML data via the OHSU CompBio Data Portal, we require a set of working agreements that define how and where the BeatAML data used in the Portal. 
+
+This encompasses how the BeatAML data will be stored and managed for use in the Portal and a set of requirements as to how authorization to access BeatAML data in the OHSU CompBio Data Portal will be managed. 
 
 ## Storage of BeatAML data
 
