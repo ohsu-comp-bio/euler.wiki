@@ -1,6 +1,8 @@
-## OHSU CompBio Data Portal / BeatAML Working Agreement
+## Introduction
 
-### Storage of BeatAML data
+In order to ensure safe distribution and use of the BeatAML data via the OHSU CompBio Data Portal, we require a set of working agreements that define how and where the BeatAML data used in the Portal will be stored and managed, and a set of requirements as to how authorization to access BeatAML data in the OHSU CompBio Data Portal will be managed. 
+
+## Storage of BeatAML data
 
 We propose:
 All data currently housed on Exacloud in the BeatAML directory of the lustre file system will be imported into the OHSU CompBio Data Portal for access and use by authorized personnel. 
@@ -14,7 +16,7 @@ Possible alternatives:
 * Only VCF and MAF files will be held in exastack. 
 * Files in Swift will be synchronized with exacloud less often/more often. 
 
-### Authorization to access BeatAML data in the Portal
+## Authorization to access BeatAML data in the Portal
 
 We propose:
 
