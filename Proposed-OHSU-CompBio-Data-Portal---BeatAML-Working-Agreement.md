@@ -1,0 +1,35 @@
+## OHSU CompBio Data Portal / BeatAML Working Agreement
+
+### Storage of BeatAML data
+
+We propose:
+All data currently housed on Exacloud in the BeatAML directory of the lustre file system will be imported into the OHSU CompBio Data Portal for access and use by authorized personnel. 
+
+This data will be housed in Swift: the built-in exastack object store. This will be in addition to the metadata about the BeatAML files from the lls-scor database, which will be housed in elasticsearch for search purposes in the data portal. All metadata from lls-scor will be stripped of any identifying features. 
+
+All data copied to Swift from exacloud will be checked (and updated as needed) once a month, to ensure synchronization of the files. 
+
+Possible alternatives:
+* Only processed data will be housed in exastack. 
+* Only VCF and MAF files will be held in exastack. 
+* Files in Swift will be synchronized with exacloud less often/more often. 
+
+### Authorization to access BeatAML data in the Portal
+
+We propose:
+
+The BeatAML group has sole authority to grant access authorization to BeatAML data in the portal. 
+
+Authorization to access BeatAML data in exacloud is equivalent to authorization to access BeatAML in Swift through the Data Portal.
+
+Therefore, if someone contacts CompBio personnel, asking for access to BeatAML data (through exacloud, the portal, or otherwise), CompBio must refer the potential user to BeatAML personnel. BeatAML may then grant access. That user now has authorization to access BeatAML data both in exacloud and in Swift through the OHSU CompBio data portal. Alternatively, if a potential user contacts BeatAML asking for access to BeatAML data(through exacloud, the portal, or otherwise), they are automatically granted access to both exacloud and Swift. 
+
+As such, when a new user is given authorization to BeatAML data by the BeatAML group, a list of authorized users is updated with their information. An update of this list automatically sends a notification to CompBio personnel who then manually grant the new user access to the BeatAML project in the data portal. 
+
+Specifically, BeatAML shall have one point of contact, person A, and CompBio shall have one point of contact, person B. Person A will have the ability to grant authorization to BeatAML data. When person A grants access to a new user in exacloud, they also update the list of authorized users, which notifies the person of contact in CompBio, person B. Person B then grants the new user access to the portal. If for whatever reason persons A or B are unavailable, there will be secondary persons A and B who will be available for contact. 
+
+### Open Questions
+* Will BAML consent to allowing files in Swift to be downloaded to a local machine through the portal, assuming the downloading user has authorization to access the BAML project? (This feature does not currently exist in the portal, but we wish to implement it in the future.)
+* Will BAML consent to sharing data with authorized users who are not affiliated with OHSU? (Use case: BD2K users)
+* How is access to BeatAML data in exacloud currently managed? Can we utilize the same process? Perhaps edit it slightly, rather then create an entirely new process?
+* Who will serve person A and person B? If person A or person B leaves or goes on vacation, who will serve as secondary persons A or B? Per the open question directly above, does person A already exist?
