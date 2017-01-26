@@ -19,7 +19,11 @@ Possible alternatives:
 * Only VCF and MAF files will be held in exastack. 
 * Files in Swift will be synchronized with exacloud less often/more often. 
 
-## Intra-organization access BeatAML data in the portal
+## BeatAML data access authorization 
+
+All login/logout authorization will be managed by [Keystone](https://github.com/ohsu-computational-biology/euler/wiki/Keystone), the built-in exastack identity service.
+
+### Intra-organization access BeatAML data in the portal
 
 We propose:
 
@@ -31,7 +35,7 @@ As such, when a new user is given authorization to BeatAML data by the BeatAML g
 
 Specifically, BeatAML shall have one point of contact, person A, and CompBio shall have one point of contact, person B. Person A will have the ability to grant authorization to BeatAML data. When person A grants access to a new user in exacloud, they also update the list of authorized users, which notifies the person of contact in CompBio, person B. Person B then grants the new user access to the portal. The new user may then access BeatAML through exacloud or through the portal using their regular OHSU login. If for whatever reason persons A or B are unavailable, there will be secondary persons A and B who will be available for contact. 
 
-## Inter-organization access BeatAML data in the portal
+### Inter-organization access BeatAML data in the portal
 
 Assuming the answer to 'Open Question 3' is 'yes,' we require a way to additionally safely share BeatAML data outside of the organization. 
 
