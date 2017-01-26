@@ -2,7 +2,7 @@
 
 In order to make data files accessible through the Knight Cancer Institute Data Portal, the DMS need to have a common storage space for those files.
 
-Swift, also known more formally as OpenStack Object Storage, is a highly available, distributed, eventually consistent object/blob store. It provides a way for organizations to store lots of data efficiently, safely, and cheaply. It provides a RESTful API and swift client for access to data stored in Swift. It provides a single location for files while also giving the ability to divide them into buckets for project management. It is horizontally scalable and has internally-managed replication for data protection.``
+Swift, also known more formally as OpenStack Object Storage, is a highly available, distributed, eventually consistent object/blob store. It provides a way for organizations to store lots of data efficiently, safely, and cheaply. It provides a RESTful API and swift client for access to data stored in Swift. It provides a single location for files while also giving the ability to divide them into buckets for project management. It is horizontally scalable and has internally-managed replication for data protection.
 
 ## Overview
 
