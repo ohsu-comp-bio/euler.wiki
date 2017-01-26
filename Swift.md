@@ -8,5 +8,65 @@ Swift is an object store deployed with OpenStack that provides simple file manag
 
 > Swift is a highly available, distributed, eventually consistent object/blob store. Organizations can use Swift to store lots of data efficiently, safely, and cheaply.
 
+> OpenStack Object Storage (swift) is used for redundant, scalable data storage using clusters of standardized servers to store petabytes of accessible data. It is a long-term storage system for large amounts of static data which can be retrieved and updated. Object Storage uses a distributed architecture with no central point of control, providing greater scalability, redundancy, and permanence. Objects are written to multiple hardware devices, with the OpenStack software responsible for ensuring data replication and integrity across the cluster. Storage clusters scale horizontally by adding new nodes. Should a node fail, OpenStack works to replicate its content from other active nodes. Because OpenStack uses software logic to ensure data replication and distribution across different devices, inexpensive commodity hard drives and servers can be used in lieu of more expensive equipment.
+Object Storage is ideal for cost effective, scale-out storage. It provides a fully distributed, API-accessible storage platform that can be integrated directly into applications or used for backup, archiving, and data retention.
+
+The key characteristics of Object Storage are that:
+
+* All objects stored in Object Storage have a URL.
+* All objects stored are replicated 3✕ in as-unique-as-possible zones, which can be defined as a group of drives, a node, a rack, and so on.
+* All objects have their own metadata.
+* Developers interact with the object storage system through a RESTful HTTP API.
+* Object data can be located anywhere in the cluster.
+* The cluster scales by adding additional nodes without sacrificing performance, which allows a more cost-effective linear storage expansion than fork-lift upgrades.
+* Data does not have to be migrated to an entirely new storage system.
+* New nodes can be added to the cluster without downtime.
+* Failed nodes and disks can be swapped out without downtime.
+* It runs on industry-standard hardware, such as Dell, HP, and Supermicro.
+
+Developers can either write directly to the Swift API or use one of the many client libraries that exist for all of the popular programming languages, such as Java, Python, Ruby, and C#. Amazon S3 and RackSpace Cloud Files users should be very familiar with Object Storage. Users new to object storage systems will have to adjust to a different approach and mindset than those required for a traditional filesystem.
+
+## Swift Architecture
+
+![image](http://docs.openstack.org/admin-guide/_images/objectstorage-buildingblocks.png)
+
+### proxy servers
+
+Proxy servers are the public face of Object Storage and handle all of the incoming API requests. Once a proxy server receives a request, it determines the storage node based on the object’s URL. Proxy servers also coordinate responses, handle failures, and coordinate timestamps.
+
+### ring
+
+A ring represents a mapping between the names of entities stored on disks and their physical locations. There are separate rings for accounts, containers, and objects. When other components need to perform any operation on an object, container, or account, they need to interact with the appropriate ring to determine their location in the cluster.
+
+### zones
+
+Object Storage allows configuring zones in order to isolate failure boundaries. If possible, each data replica resides in a separate zone. At the smallest level, a zone could be a single drive or a grouping of a few drives. If there were five object storage servers, then each server would represent its own zone. Larger deployments would have an entire rack (or multiple racks) of object servers, each representing a zone. The goal of zones is to allow the cluster to tolerate significant outages of storage servers without losing all replicas of the data.
+
+### accounts and containers
+
+Each account and container is an individual SQLite database that is distributed across the cluster. An account database contains the list of containers in that account. A container database contains the list of objects in that container. To keep track of object data locations, each account in the system has a database that references all of its containers, and each container database references each object.
+
+![image](http://docs.openstack.org/admin-guide/_images/objectstorage-accountscontainers.png)
+
+### partitions
+
+A partition is a collection of stored data. This includes account databases, container databases, and objects. Partitions are core to the replication system.
+
+Think of a partition as a bin moving throughout a fulfillment center warehouse. Individual orders get thrown into the bin. The system treats that bin as a cohesive entity as it moves throughout the system. A bin is easier to deal with than many little things. It makes for fewer moving parts throughout the system.
+
+System replicators and object uploads/downloads operate on partitions. As the system scales up, its behavior continues to be predictable because the number of partitions is a fixed number.
+
+Implementing a partition is conceptually simple, a partition is just a directory sitting on a disk with a corresponding hash table of what it contains.
+
+Individual replications of partitions (of which there are three by default) sit in different zones. 
+
+[More information on architecture.](http://docs.openstack.org/admin-guide/objectstorage-components.html)
+
+### Overall Swift Implementation
+
+![image](http://docs.openstack.org/admin-guide/_images/objectstorage-nodes.png)
+
+Each proxy node is a (distributed) piece of the Swift brain: the proxy server. Each API request to swift gets routed via a proxy node to one of the partitions containing the thrice-replicated data in one of the zones. 
+
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
