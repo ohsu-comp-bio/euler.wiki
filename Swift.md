@@ -102,6 +102,8 @@ or
 
   `/v1/ohsu-dcc/BAML-US/datawave-2/rnaseq/fastq/160730_D00735_0134_AC9JR0ANXX/Sample_RNA160513JT_20-00068/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz`
 
+where _ohsu-dcc_ would be the OpenStack keystone project for portal storage, and _BAML-US_ would be a Swift container.
+
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
 
