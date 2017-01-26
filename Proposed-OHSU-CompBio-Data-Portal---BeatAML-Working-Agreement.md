@@ -10,7 +10,7 @@ We propose:
 
 All data currently housed on Exacloud in the BeatAML directory of the lustre file system will be imported into the OHSU CompBio Data Portal for access and use by authorized personnel. 
 
-This data will be housed in Swift, the built-in exastack object store. This will be in addition to the metadata about the BeatAML files from the lls-scor database, which will be housed in elasticsearch for search purposes in the data portal. All metadata from lls-scor will be stripped of any identifying features. 
+This data will be housed in [Swift](https://github.com/ohsu-computational-biology/euler/wiki/Swift), the built-in exastack object store. This will be in addition to the metadata about the BeatAML files from the lls-scor database, which will be housed in elasticsearch for search purposes in the data portal. All metadata from lls-scor will be stripped of any identifying features. 
 
 All data copied to Swift from exacloud will be checked (and updated as needed) once a month, to ensure synchronization of the files. 
 
