@@ -62,7 +62,7 @@ Individual replications of partitions (of which there are three by default) sit 
 
 [More information on architecture.](http://docs.openstack.org/admin-guide/objectstorage-components.html)
 
-### Overall Swift Implementation
+## Overall Swift Implementation
 
 ![image](http://docs.openstack.org/admin-guide/_images/objectstorage-nodes.png)
 
@@ -70,3 +70,6 @@ Each proxy node is a (distributed) piece of the Swift brain: the proxy server. E
 
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
+
+API
+* http://docs.openstack.org/developer/swift/api/object_api_v1_overview.html
