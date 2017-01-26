@@ -19,7 +19,7 @@ Possible alternatives:
 * Only VCF and MAF files will be held in exastack. 
 * Files in Swift will be synchronized with exacloud less often/more often. 
 
-## Intra-organization authorization to access BeatAML data in the Portal
+## Intra-organization access BeatAML data in the portal
 
 We propose:
 
@@ -31,7 +31,9 @@ As such, when a new user is given authorization to BeatAML data by the BeatAML g
 
 Specifically, BeatAML shall have one point of contact, person A, and CompBio shall have one point of contact, person B. Person A will have the ability to grant authorization to BeatAML data. When person A grants access to a new user in exacloud, they also update the list of authorized users, which notifies the person of contact in CompBio, person B. Person B then grants the new user access to the portal. The new user may then access BeatAML through exacloud or through the portal using their regular OHSU login. If for whatever reason persons A or B are unavailable, there will be secondary persons A and B who will be available for contact. 
 
-## Intra-organization authorization to access BeatAML data in the Portal
+## Inter-organization access BeatAML data in the portal
+
+// TODO
 
 ## Open Questions
 * Is it an effective use of storage space to make *all* BeatAML files available through the Data Portal? Would it be sufficient to only share the processed files? Which files are the ones used most often?
