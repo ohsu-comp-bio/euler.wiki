@@ -80,6 +80,20 @@ Individual replications of partitions (of which there are three by default) sit 
 
 Each proxy node is a (distributed) piece of the Swift brain: the proxy server. Each API request to swift gets routed via a proxy node to one of the partitions containing the thrice-replicated data in one of the zones. 
 
+## Euler Deployment of Swift (?)
+
+Open question: are we going to consider data portal projects to be 'accounts' in swift or sets of 'containers' due to the fact that ACLs can only be configured at the container level?
+
+For our purposes, "projects" will be synonymous with containers rather than accounts. We use the term 'account' to refer to that which OpenStack considers a 'project.' We use the term 'project' to refer to a stufy registered in the data portal with a set of data files associated with it. This is due to the fact that ACLs cannot be configured at the account level, but only on the container level. 
+
+Thus, is order to implement project-level security in the Knight Cancer Data Portal, we need container-level security inside of Swift. Any user of the data portal with access to any project in the portal may log into the same account in Swift. However inside of swift they may only access the containers associated with the projects they have access to sue to configuration of ACLs.
+
+Single-project Containers: A user may only view the files in the container if the user has access to the project whose files are stored within the container. Use case: private projects.
+
+Two-project Containers: All files in the container are associated with both projects. A user may only the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
+
+// TODO: duplicate files (what's the use case?) and shared projects (might they just have their own provate containers, but the user has access to both)
+
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
 
