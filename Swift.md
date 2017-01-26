@@ -2,14 +2,23 @@
 
 In order to make data files accessible through the Knight Cancer Institute Data Portal, the DMS need to have a common storage space for those files.
 
-Swift is an object store deployed with OpenStack that provides simple file management. It provides a single location for files while also giving the ability to divide them into buckets for project management. Files inside of swift are accessible via a simple swift client. 
+Swift, also known more formally as OpenStack Object Storage, is a highly available, distributed, eventually consistent object/blob store. It provides a way for organizations to store lots of data efficiently, safely, and cheaply. It provides a RESTful API and swift client for access to data stored in Swift. It provides a single location for files while also giving the ability to divide them into buckets for project management. It is horizontally scalable and has internally-managed replication for data protection.``
 
 ## Overview
 
-> Swift is a highly available, distributed, eventually consistent object/blob store. Organizations can use Swift to store lots of data efficiently, safely, and cheaply.
+> `OpenStack Object Storage (swift) is used for redundant, scalable data storage using clusters of standardized servers to store petabytes of accessible data. It is a long-term storage system for large amounts of static data which can be retrieved and updated. Object Storage uses a distributed architecture with no central point of control, providing greater scalability, redundancy, and permanence. Objects are written to multiple hardware devices, with the OpenStack software responsible for ensuring data replication and integrity across the cluster. Storage clusters scale horizontally by adding new nodes. Should a node fail, OpenStack works to replicate its content from other active nodes. Because OpenStack uses software logic to ensure data replication and distribution across different devices, inexpensive commodity hard drives and servers can be used in lieu of more expensive equipment.
+Object Storage is ideal for cost effective, scale-out storage. It provides a fully distributed, API-accessible storage platform that can be integrated directly into applications or used for backup, archiving, and data retention.`
 
-> OpenStack Object Storage (swift) is used for redundant, scalable data storage using clusters of standardized servers to store petabytes of accessible data. It is a long-term storage system for large amounts of static data which can be retrieved and updated. Object Storage uses a distributed architecture with no central point of control, providing greater scalability, redundancy, and permanence. Objects are written to multiple hardware devices, with the OpenStack software responsible for ensuring data replication and integrity across the cluster. Storage clusters scale horizontally by adding new nodes. Should a node fail, OpenStack works to replicate its content from other active nodes. Because OpenStack uses software logic to ensure data replication and distribution across different devices, inexpensive commodity hard drives and servers can be used in lieu of more expensive equipment.
-Object Storage is ideal for cost effective, scale-out storage. It provides a fully distributed, API-accessible storage platform that can be integrated directly into applications or used for backup, archiving, and data retention.
+Swift is implementable with Keystone for data access authentication. When the user is authenticated using Keystone, they are authenticated for specific accounts. Keystone supports the use of per-container [Access Control Lists](http://docs.openstack.org/developer/swift/overview_acl.html) to grant object authorization to users who are not admins (owners) of the account. (ACLs) In the OpenStack world, account is synonymous with project. Accounts (projects) hold containers which hold objects (files, images, etc.). Resource paths in Swift are of the form 
+
+```
+/v1/{account}/{container}/{object}
+```
+
+
+**Note:** An object name may be of the form `flowers/roses.png`. Swift can be configured to accept this as a valid name, but this does not indicate that Object Storage has a sub-hierarchy called flowers because containers do not store objects in actual sub-directories. However, the inclusion of `/` or a similar naming convention enables the creation of pseudo-hierarchical folders or directories.
+
+
 
 The key characteristics of Object Storage are that:
 
@@ -23,6 +32,8 @@ The key characteristics of Object Storage are that:
 * New nodes can be added to the cluster without downtime.
 * Failed nodes and disks can be swapped out without downtime.
 * It runs on industry-standard hardware, such as Dell, HP, and Supermicro.
+
+
 
 Developers can either write directly to the Swift API or use one of the many client libraries that exist for all of the popular programming languages, such as Java, Python, Ruby, and C#. Amazon S3 and RackSpace Cloud Files users should be very familiar with Object Storage. Users new to object storage systems will have to adjust to a different approach and mindset than those required for a traditional filesystem.
 
@@ -73,3 +84,6 @@ Each proxy node is a (distributed) piece of the Swift brain: the proxy server. E
 
 API
 * http://docs.openstack.org/developer/swift/api/object_api_v1_overview.html
+
+Keystone with Swift
+* http://docs.openstack.org/developer/swift/overview_auth.html#configuring-swift-to-use-keystone
