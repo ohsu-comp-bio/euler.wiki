@@ -33,7 +33,13 @@ Specifically, BeatAML shall have one point of contact, person A, and CompBio sha
 
 ## Inter-organization access BeatAML data in the portal
 
-// TODO
+Assuming the answer to 'Open Question 3' is 'yes,' we require a way to additionally safely share BeatAML data outside of the organization. 
+
+We propose: 
+
+In order for a potential user to ask for access to BeatAML data in the data portal, the potential user must be affiliated with a recognized research institution with which OHSU CompBio has developed a working agreement to share their data portal. 
+
+The potential user emails Person B in CompBio, and CompBio creates a username handle for the external user. The external user may now log in to the OHSU CompBio Data Portal, but cannot view any information associated with BeatAML data. The external user must make a second request to Person B to access the BeatAML project. Person B then forwards the information of the external user to Person A, who grants access by adding the external user to the list of authorized BeatAML users. This alerts Person B to add the external user to the BeatAML project, as in the intra-organization case. Person B manually grants the external user access to the BeatAML project in the data portal. 
 
 ## Open Questions
 * Is it an effective use of storage space to make *all* BeatAML files available through the Data Portal? Would it be sufficient to only share the processed files? Which files are the ones used most often?
