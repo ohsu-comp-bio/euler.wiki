@@ -92,7 +92,15 @@ Single-project Containers: A user may only view the files in the container if th
 
 Two-project Containers: All files in the container are associated with both projects. A user may only the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
 
-// TODO: duplicate files (what's the use case?) and shared projects (might they just have their own provate containers, but the user has access to both)
+// TODO: duplicate files (what's the use case?) and shared projects (might they just have their own private containers, but the user has access to both)
+
+A Swift path for BAML data could be
+
+ `/v1/ohsu-dcc/BAML-US/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz`
+
+or
+
+  `/v1/ohsu-dcc/BAML-US/datawave-2/rnaseq/fastq/160730_D00735_0134_AC9JR0ANXX/Sample_RNA160513JT_20-00068/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz`
 
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
