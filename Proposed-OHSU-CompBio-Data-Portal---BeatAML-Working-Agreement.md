@@ -33,6 +33,7 @@ As such, when a new user is given authorization to BeatAML data by the BeatAML g
 Specifically, BeatAML shall have one point of contact, person A, and CompBio shall have one point of contact, person B. Person A will have the ability to grant authorization to BeatAML data. When person A grants access to a new user in exacloud, they also update the list of authorized users, which notifies the person of contact in CompBio, person B. Person B then grants the new user access to the portal. If for whatever reason persons A or B are unavailable, there will be secondary persons A and B who will be available for contact. 
 
 ## Open Questions
+* Is it an effective use of storage space to make *all* BeatAML files available through the Data Portal? Would it be sufficient to only share the processed files? Which files are the ones used most often?
 * Will BeatAML consent to allowing files in Swift to be downloaded to a local machine through the portal, assuming the downloading user has authorization to access the BAML project? (This feature does not currently exist in the portal, but we wish to implement it in the future.)
 * Will BAML consent to sharing data with authorized users who are not affiliated with OHSU? (Use case: BD2K users)
 * How is access to BeatAML data in exacloud currently managed? Can we utilize the same process? Perhaps edit it slightly, rather then create an entirely new process?
