@@ -40,9 +40,10 @@ Follow Up Action, Corrective Actions (DO)
 Desired outcome:
 * Infrastructure for hosting and sharing well-curated data in standard formats allowing integration with public data.
 * Build an “analysis ready” shared resource of high-value publicly available datasets.
-* Provide consulting services and “pre-award” basic bioinformatics support.
+* Achieve broad usage by OHSU researchers. 
 * As a BD2K-Researcher , I need to find data across my institution and my partners.
 * As a BD2K-Researcher, I need to analyze those query results in a time efficient manner.
+* As an OICR stakeholder, I need to add feature enhancements to oicr portal roadmap -- e.g. support for RNA-seq, drug response data, etc.
 
 Action plan:
 * Refresh on-campus exastack instance with all 70 OICR projects + latest BAML [status](https://ohsucompbio.atlassian.net/browse/EUL-9)
