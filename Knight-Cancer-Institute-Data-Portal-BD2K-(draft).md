@@ -73,8 +73,22 @@ Share the successfully implemented actions (ACT)
 Effect Confirmation:
 * monthly reports
   * usage analytics 
-  * survey ohsu users 
-  * survey bd2k users
+    * Google Analytics: capture site metrics
+  * survey ohsu and bd2k users
+    * Pre-order page: Present the dcc portal to potential projects with the aim of informing them of capabilities and inviting them enough to enquire, before we've loaded their data. The team would follow up with enquiries to determine feasibility and roadmap.
+    * Explainer Video: A video demonstrating the portal user experience. 
+    * Unscripted interview with customers designed to elicit information about their problems and the solutions the portal tries to solve. These interviews are meant to be exploratory rather than as a sales pitch. This process can be continued by listing down the problems the portal should solve and then asking what the customer thinks about them as well as how they would rank each problem. 
+       * KISS:
+         * What are you trying to get done? (Gather context)
+         * How do you currently do this? (Analyze workflow)
+         * What could be better about how you do this? (Find opportunities)
+       For each of these questions follow through with [Toyoda's 5 Whys](https://en.wikipedia.org/wiki/5_Whys)
+Collaboration:
+  * feedback to oicr
+  * future roadmap
+  * integrations TESS, CCC, BMEG
+  * oicr roadmap
+ 
 
 Collaboration:
   * feedback to oicr
