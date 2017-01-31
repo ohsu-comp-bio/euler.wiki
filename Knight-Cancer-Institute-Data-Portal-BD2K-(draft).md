@@ -9,12 +9,11 @@ Establish the business context and importance of a specific problem or issue
 Problem description, Initial Perception (PLAN)
 ```
 
-For a  Researcher
-* who needs to  analyze,discover or manage omics data, pipeline results, clinical variables & drug response data;
-* the Knight Cancer Institute Data Portal project is a data architecture,  federated query engine and CCC feature
-* that presents a single point of access to queries in different data stores with a minimum integration investment
-* unlike current practices that have multiple foreign keys in different systems, multiple dependencies, or force disruptive standardization
-* the Knight Cancer Institute Data Portal project will  provide a normalized query model, ETL tools, user interface and GA4GH endpoint enabling inter and intra lab collaboration
+For a  Researcher who needs to  analyze, discover or manage omics data, pipeline results, clinical variables & drug response data the Knight Cancer Institute Data Portal project will;
+* provide a data architecture,  federated query engine and CCC feature that presents a single point of access to queries in different data stores with a minimum integration investment,
+* provide a normalized query model, ETL tools, user interface and GA4GH endpoint enabling inter and intra lab collaboration
+* avoid current practices that have multiple foreign keys in different systems, multiple dependencies, or force disruptive standardization.
+ 
 
 
 ## 2.	Mission: 
