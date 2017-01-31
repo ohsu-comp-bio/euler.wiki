@@ -80,6 +80,7 @@ Share the successfully implemented actions (ACT)
       * What are you trying to get done? (Gather context)
       * How do you currently do this? (Analyze workflow)
       * What could be better about how you do this? (Find opportunities)
+
        For each of these questions follow through with [Toyoda's 5 Whys](https://en.wikipedia.org/wiki/5_Whys)
 
 #### Collaboration:
