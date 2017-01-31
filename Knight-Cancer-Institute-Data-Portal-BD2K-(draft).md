@@ -70,7 +70,7 @@ Share the successfully implemented actions (ACT)
 * Map out the follow-up process
 ```
 
-Effect Confirmation:
+#### Effect Confirmation:
 * Google Analytics: capture site metrics
 * Pre-order page: Present the dcc portal to potential projects with the aim of informing them of capabilities and inviting them enough to enquire, before we've loaded their data. The team would follow up with enquiries to determine feasibility and roadmap.
 * Explainer Video: A video demonstrating the portal user experience. 
@@ -82,18 +82,9 @@ Effect Confirmation:
       * What could be better about how you do this? (Find opportunities)
        For each of these questions follow through with [Toyoda's 5 Whys](https://en.wikipedia.org/wiki/5_Whys)
 
-Collaboration:
+#### Collaboration:
   * feedback to oicr
   * future roadmap
   * integrations TESS, CCC, BMEG
   * oicr roadmap
  
-
-Collaboration:
-  * feedback to oicr
-  * future roadmap
-  * integrations TESS, CCC, BMEG
-  * oicr roadmap
- 
-
-
