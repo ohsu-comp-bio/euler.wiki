@@ -19,7 +19,7 @@ These are further refined in [the agile manifesto](http://www.ambysoft.com/essay
   * Simplicity – the maximization of use of pre-existing work – is essential. Focus on high value activities, maximize leverage of 'prior art' such as open source software and existing services
 
 
-* We believe in in the value of planning collectively as a team
+* We believe in the value of planning collectively as a team
    * We as a team agree to follow the working agreements below and plan using the sprint planning meetings, demos, retrospectives and Jira tracking.  
 
 
