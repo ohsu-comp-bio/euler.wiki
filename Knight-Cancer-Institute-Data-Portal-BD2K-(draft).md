@@ -53,6 +53,10 @@ Action plan:
   2. Consensus for what data to share external to exacloud (via portal download)
   3. Development of introductory materials & presentations (repurpose OICR materials?)
   4. Implementation of a secure portal, available to users identified in (i). 
+* Consensus on how to proceed with an externally facing portal
+  1. Handoff to ACC
+  2. Deployment pipeline for different environment contexts (Development, Test, Staging, Production)
+
 
 ### Discussion documents
 
