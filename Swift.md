@@ -80,29 +80,42 @@ Individual replications of partitions (of which there are three by default) sit 
 
 Each proxy node is a (distributed) piece of the Swift brain: the proxy server. Each API request to swift gets routed via a proxy node to one of the partitions containing the thrice-replicated data in one of the zones. 
 
-## Euler Deployment of Swift (?)
-
-Open question: are we going to consider data portal projects to be 'accounts' in swift or sets of 'containers' due to the fact that ACLs can only be configured at the container level?
+## Proposed Euler Deployment of Swift
 
 For our purposes, "projects" will be synonymous with containers rather than accounts. We use the term 'account' to refer to that which OpenStack considers a 'project.' We use the term 'project' to refer to a study registered in the data portal with a set of data files associated with it. This is due to the fact that ACLs cannot be configured at the account level, but only on the container level. 
 
 Thus, is order to implement project-level security in the Knight Cancer Data Portal, we need container-level security inside of Swift. Any user of the data portal with access to any project in the portal may log into the same account in Swift. However inside of swift they may only access the containers associated with the projects they have access to sue to configuration of ACLs.
 
-Single-project Containers: A user may only view the files in the container if the user has access to the project whose files are stored within the container. Use case: private projects.
+Single-project Containers: A user may only view the files in the container if the user has access to the project whose files are stored within the container. Use case: private projects which share no files.
 
-Two-project Containers: All files in the container are associated with both projects. A user may only the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
-
-// TODO: duplicate files (what's the use case?) and shared projects (might they just have their own private containers, but the user has access to both)
-
-A Swift path for BAML data could be
-
- `/v1/ohsu-dcc/BAML-US/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz`
-
+Proposed naming scheme:
+```
+/v1/ohsu-dcc/BAML-US/container1/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz
 or
+/v1/ohsu-dcc/BAML-US/container1/datawave-2/rnaseq/fastq/160730_D00735_0134_AC9JR0ANXX/Sample_RNA160513JT_20-00068/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz
+```
+where _ohsu-dcc_ would be the OpenStack keystone project for portal storage, and _BAML-US/container1_ would be a Swift container.
 
-  `/v1/ohsu-dcc/BAML-US/datawave-2/rnaseq/fastq/160730_D00735_0134_AC9JR0ANXX/Sample_RNA160513JT_20-00068/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz`
+Two-project Containers: All files in the container are associated with both projects. A user may only access the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
 
-where _ohsu-dcc_ would be the OpenStack keystone project for portal storage, and _BAML-US_ would be a Swift container.
+Many-project Containers: All files in the container are associated with all projects the container is associated with. Use case: heavily shared files, like reference genomes.
+
+Proposed naming scheme for two-project and many-project containers:
+```
+/v1/ohsu-dcc/BAML-US&BRCA-UK/container1/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz
+or
+/v1/ohsu-dcc/BAML-US&BRCA-UK/container1/datawave-2/rnaseq/fastq/160730_D00735_0134_AC9JR0ANXX/Sample_RNA160513JT_20-00068/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz 
+```
+where projects are arranged alphabetically in the _project1&project2_ format.
+
+Common Containers: Files which are associated with all projects. 
+
+Proposed naming scheme:
+```
+/v1/ohsu-dcc/common/container1/RNA160513JT_20-00068_S38_L006_R1_001.fastq.gz 
+```
+
+Note: Duplicate files should not happen. Rather, there will be one instance of the file in a container associated with more than one project. 
 
 ### Additional Reading
 * http://docs.openstack.org/developer/swift/
