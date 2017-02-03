@@ -86,7 +86,7 @@ For our purposes, "projects" will be synonymous with containers rather than acco
 
 Thus, is order to implement project-level security in the Knight Cancer Data Portal, we need container-level security inside of Swift. Any user of the data portal with access to any project in the portal may log into the same account in Swift. However inside of swift they may only access the containers associated with the projects they have access to sue to configuration of ACLs.
 
-Single-project Containers: A user may only view the files in the container if the user has access to the project whose files are stored within the container. Use case: private projects which share no files.
+* Single-project Containers: A user may only view the files in the container if the user has access to the project whose files are stored within the container. Use case: private projects which share no files.
 
 Proposed naming scheme:
 ```
@@ -96,9 +96,9 @@ or
 ```
 where _ohsu-dcc_ would be the OpenStack keystone project for portal storage, and _BAML-US/container1_ would be a Swift container.
 
-Two-project Containers: All files in the container are associated with both projects. A user may only access the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
+* Two-project Containers: All files in the container are associated with both projects. A user may only access the files in the container if the user has access to at least one of the projects. Use case: projects which share some or all files.
 
-Many-project Containers: All files in the container are associated with all projects the container is associated with. Use case: heavily shared files, like reference genomes.
+* Many-project Containers: All files in the container are associated with all projects the container is associated with. Use case: heavily shared files, like reference genomes.
 
 Proposed naming scheme for two-project and many-project containers:
 ```
@@ -108,7 +108,7 @@ or
 ```
 where projects are arranged alphabetically in the _project1&project2_ format.
 
-Common Containers: Files which are associated with all projects. 
+* Common Containers: Files which are associated with all projects. 
 
 Proposed naming scheme:
 ```
