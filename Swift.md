@@ -80,6 +80,63 @@ Individual replications of partitions (of which there are three by default) sit 
 
 Each proxy node is a (distributed) piece of the Swift brain: the proxy server. Each API request to swift gets routed via a proxy node to one of the partitions containing the thrice-replicated data in one of the zones. 
 
+## Interacting with Swift
+
+OpenStack provides command line clients written in python for interacting with their software. The general client is `python-openstack client` and the swift specific client is `python-swift client`.
+
+The python swift client also includes a `swiftclient` module for interacting with the swift API via scripts and in addition to the command line mentioned: `swift`.
+
+Install: 
+```
+pip install python-swiftclient
+```
+
+You will need to locate your OpenStack RC file for the instance of OpenStack you wish to interact with.
+Eaxmple:
+```
+In ~/openrc:
+
+export OS_USERNAME=<your user>
+export OS_PASSWORD=<your pass>
+export OS_PROJECT_NAME=<your project>
+export OS_AUTH_URL=<your authentication instance (keystone)>
+export OS_PROJECT_DOMAIN_NAME=<your domain name>
+export OS_USER_DOMAIN_ID=<your domain id>
+export OS_IDENTITY_API_VERSION=3
+
+source ~/openrc
+```
+
+`swift stat` will give basic information about the state of the domain you've logged into, e.g. the number of containers present. 
+
+`swift stat container-name` will display status information about a specific container. 
+
+Create a container:
+```
+swift post container-name
+```
+
+Upload a file(s):
+```swift upload container-name file-a files-* dir-name```
+As shown, this can be used to upload a single file, set of files, or a directory of files. 
+**Note:** Any relative path entered to the swift client in this command will become part of the filename in swift, since swift has no true directory structure. 
+
+Download a file(s):
+```
+swift download container-name
+swift download container-name object-name
+```
+The first command will download an entire container of files; the second will download only a specific object (file).
+
+Update metadata about a container or file:
+```
+swift post [options] [container] [object]
+```
+
+
+
+
+
 ## Proposed Euler Deployment of Swift
 
 For our purposes, "projects" will be synonymous with containers rather than accounts. We use the term 'account' to refer to that which OpenStack considers a 'project.' We use the term 'project' to refer to a study registered in the data portal with a set of data files associated with it. This is due to the fact that ACLs cannot be configured at the account level, but only on the container level. 
@@ -125,3 +182,6 @@ API
 
 Keystone with Swift
 * http://docs.openstack.org/developer/swift/overview_auth.html#configuring-swift-to-use-keystone
+
+Swift Client
+* https://github.com/openstack/python-swiftclient
