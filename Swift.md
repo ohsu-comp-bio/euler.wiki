@@ -86,13 +86,13 @@ OpenStack provides command line clients written in python for interacting with t
 
 The python swift client also includes a `swiftclient` module for interacting with the swift API via scripts and in addition to the command line mentioned: `swift`.
 
-Install: 
+**Install:** 
 ```
 pip install python-swiftclient
 ```
 
 You will need to locate your OpenStack RC file for the instance of OpenStack you wish to interact with.
-Eaxmple:
+Example:
 ```
 In ~/openrc:
 
@@ -111,24 +111,24 @@ source ~/openrc
 
 `swift stat container-name` will display status information about a specific container. 
 
-Create a container:
+**Create a container:**
 ```
 swift post container-name
 ```
 
-Upload a file(s):
+**Upload a file(s):**
 ```swift upload container-name file-a files-* dir-name```
 As shown, this can be used to upload a single file, set of files, or a directory of files. 
-**Note:** Any relative path entered to the swift client in this command will become part of the filename in swift, since swift has no true directory structure. 
+_Note:_ Any relative path entered to the swift client in this command will become part of the filename in swift, since swift has no true directory structure. 
 
-Download a file(s):
+**Download a file(s):**
 ```
 swift download container-name
 swift download container-name object-name
 ```
 The first command will download an entire container of files; the second will download only a specific object (file).
 
-Update metadata about a container or file:
+**Update metadata about a container or file:**
 ```
 swift post [options] [container] [object]
 ```
