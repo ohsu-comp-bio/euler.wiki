@@ -40,7 +40,7 @@ Action plan:
 ![image](https://cloud.githubusercontent.com/assets/47808/22167998/aa5d89c4-df1e-11e6-9105-22e844ae6858.png)
 
 `Public exastack`
-![image](https://cloud.githubusercontent.com/assets/47808/22661791/94e15f2c-ec5b-11e6-893a-f998da7a0956.png)
+![image](https://cloud.githubusercontent.com/assets/47808/22662311/5c722304-ec5d-11e6-9479-9c6d517c368b.png)
 
 
 
