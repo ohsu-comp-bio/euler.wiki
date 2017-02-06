@@ -105,9 +105,9 @@ nova disable-service --reason 'Feb 2017 maintenance' $HOST nova-compute
 # suspend ACTIVE instances on $HOST
 for GUID in $(openstack server list \
                   --host $HOST --all-projects \
-                  -c ID -c Status -f csv \
+                  -c ID -c Status -f value \
               grep ACTIVE |\
-              cut -d, -f1)
+              cut -d' ' -f1)
 do
   openstack server suspend $GUID
   if test 0 -ne $?; then
