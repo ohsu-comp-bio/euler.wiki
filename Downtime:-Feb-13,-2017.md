@@ -82,3 +82,65 @@ downtime is to monitor ongoing operations of a running instance.
  * Reboot exastack-00 (control node) and monitor one or more instances throughout.
  * Send all-clear e-mail.
  * Codify and publish notes.
+
+## Gory Details
+
+The exact invocations for the steps below are still in flux because
+I've had no chance to test them. In theory, they work...
+
+### To restart compute nodes
+
+```sh
+#!/usr/bin/bash
+#
+# to be run from the control node
+
+# define host undergoing maintenance
+HOST="exastack-04.ohsu.edu"
+
+# grab credentials
+source /root/keystonerc_admin
+nova disable-service --reason 'Feb 2017 maintenance' $HOST nova-compute
+
+# suspend ACTIVE instances on $HOST
+for GUID in $(openstack server list \
+                  --host $HOST --all-projects \
+                  -c ID -c Status -f csv \
+              grep ACTIVE |\
+              cut -d, -f1)
+do
+  openstack server suspend $GUID
+  if test 0 -ne $?; then
+    echo "Failed to suspect server $GUID" 1>&2
+    echo "Exiting now." 1>&2
+    exit 1
+  fi
+done
+```
+
+Then log into `$HOST` to patch and reboot it. The `shutdown` step is
+best done from a text console, not via SSH.
+
+```sh
+#!/usr/bin/bash
+systemctl stop puppet.service
+yum clean all
+yum -y update
+shutdown -r now
+```
+
+After a host has rebooted, log in and verify the `nova-compute` service
+is running. Then, from control node, resume the VMs suspended above.
+
+### Compute/Cinder Nodes
+
+TBD
+
+### Network Node
+
+TBD
+
+### Compute Node
+
+TBD
+
