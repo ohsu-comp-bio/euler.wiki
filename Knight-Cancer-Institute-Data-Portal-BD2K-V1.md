@@ -42,7 +42,7 @@ Action plan:
 `Public exastack`
 ![image](https://cloud.githubusercontent.com/assets/47808/22662311/5c722304-ec5d-11e6-9479-9c6d517c368b.png)
 
-
+Right click "Open image in new tab" to see in better resolution
 
 
 ## 3.	Success Criteria: 
