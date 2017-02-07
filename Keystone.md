@@ -51,6 +51,12 @@ Tokens are like sessions/subjects acting on behalf of users. Basically, a token 
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21735200/b69fdd20-d41c-11e6-8509-e197707d7d62.png)
 
+
+## Usage pattern
+
+![image](https://cloud.githubusercontent.com/assets/47808/22712558/0abfa8dc-ed3a-11e6-97ce-57eb157b33df.png)
+
+
 ## Euler data flows
 
 ![image](https://cloud.githubusercontent.com/assets/47808/21244620/5984d082-c2d3-11e6-8576-397a419409ec.png)

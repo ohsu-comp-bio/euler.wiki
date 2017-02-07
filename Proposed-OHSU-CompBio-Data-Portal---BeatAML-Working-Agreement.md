@@ -21,13 +21,14 @@ Possible alternatives:
 
 ## BeatAML data access authorization 
 
-All login/logout authorization will be managed by [Keystone](https://github.com/ohsu-computational-biology/euler/wiki/Keystone), the built-in exastack identity service.
+All login/logout authorization will be managed by [Keystone](https://github.com/ohsu-computational-biology/euler/wiki/Keystone), the built-in exastack identity service, which will ultimately be managed by ACC.
 
-### Intra-organization access BeatAML data in the portal
+### Intra-organization access to BeatAML data in the portal
 
-We propose:
+CompBio is unaware of the current processes for granting access to BeatAML data in exacloud. CompBio would like leverage the current system as much as possible; in order to do that, CompBio needs assistance from the BeatAML group. Without knowledge of the current access processes, we propose:
 
-The BeatAML group has sole authority to grant access authorization to BeatAML data in the portal and that authorization to access BeatAML data in exacloud is equivalent to authorization to access BeatAML in Swift through the Data Portal.
+
+CompBio requires BeatAML approval to grant access to BeatAML data in the portal. That authorization to access BeatAML data in exacloud is equivalent to authorization to access BeatAML in Swift through the Data Portal.
 
 Therefore, if a potential user contacts CompBio personnel, asking for access to BeatAML data (through exacloud, the portal, or otherwise), CompBio must refer the potential user to BeatAML personnel. BeatAML may then grant access. That user now has authorization to access BeatAML data both in exacloud and in Swift through the OHSU CompBio data portal. Alternatively, if a potential user contacts BeatAML asking for access to BeatAML data (through exacloud, the portal, or otherwise) and are granted access, that access automatically applies to both exacloud and Swift. 
 

@@ -1,0 +1,6 @@
+Successful meeting if...
+* We get the greenlight on creating the public portal
+* identified one external BD2K user who is on IRB and exacloud access
+
+In order to get the greenlight, we need to...
+* 
