@@ -27,6 +27,8 @@ All login/logout authorization will be managed by [Keystone](https://github.com/
 
 We propose:
 
+Login/logout access in controlled by Keystone identity service, managed by ACC.
+
 The BeatAML group has sole authority to grant access authorization to BeatAML data in the portal and that authorization to access BeatAML data in exacloud is equivalent to authorization to access BeatAML in Swift through the Data Portal.
 
 Therefore, if a potential user contacts CompBio personnel, asking for access to BeatAML data (through exacloud, the portal, or otherwise), CompBio must refer the potential user to BeatAML personnel. BeatAML may then grant access. That user now has authorization to access BeatAML data both in exacloud and in Swift through the OHSU CompBio data portal. Alternatively, if a potential user contacts BeatAML asking for access to BeatAML data (through exacloud, the portal, or otherwise) and are granted access, that access automatically applies to both exacloud and Swift. 
