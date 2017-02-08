@@ -20,6 +20,14 @@ Possible alternatives:
     * Only VCF and MAF files will be held in exastack. 
     * Files on exastack will be synchronized with exacloud less often/more often. 
 
+### Storage Phase I
+
+For intra-organization data sharing and for data sharing with exacloud-enabled BD2K users, all BeatAML data on exacloud will remain on exacloud. If a user wishes to download BeatAML data using the portal, they will download a manifest from the portal. The manifest will contain a bash script to use to `scp` the desired data down from exacloud.
+
+### Storage Phase II
+
+For future inter-organization data sharing, it may be necessary to make data directly downloadable from the portal, rather than by downloading and executing a manifest script. This use case will occur if and when we share BeatAML data in the portal with users who do not have access to exacloud. Relevant BeatAML data will be copied from exacloud to the OpenStack object storage (Swift). 
+
 ## BeatAML data access authorization 
 
 All login/logout authorization will be managed by [Keystone](https://github.com/ohsu-computational-biology/euler/wiki/Keystone), the built-in exastack identity service. Authorization of personnel *will* be controlled via the OpenStack identity system administered by ACC (keystone).
