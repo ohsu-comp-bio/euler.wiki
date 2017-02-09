@@ -9,7 +9,7 @@ day as any to schedule a cluster-wide downtime for patching.
 ## Summary
 
  * **What**: Exastack rolling downtime
- * **When**: Monday, February 13 from 7:30 to 11:30 am
+ * **When**: Monday, February 13 from 12:30 to 4:30 pm
  * **Impact**: All virtual machines will need to be suspended or halted for at least a few minutes (and perhaps much longer)
 
 ## Goals
@@ -32,6 +32,12 @@ from version 1.2.17 to version 2.0.0. My suspicion is that the
 control node running libvirt 1.2.17 will not be able to communicate
 with a hypervisor running version 2.0.0 -- but it's something
 I'd like to verify.
+
+*Will ephemeral disk images survive the reboot of a hypervisor?*
+
+The documentation is unclear about this. My guess is that they'll
+behave just like any KVM-managed image and survive just fine, but
+I'm not completely sure of that assessment.
 
 *What happens to a mounted volume when its cinder storage node
 becomes unavailable?*
