@@ -37,7 +37,10 @@ I'd like to verify.
 
 The documentation is unclear about this. My guess is that they'll
 behave just like any KVM-managed image and survive just fine, but
-I'm not completely sure of that assessment.
+I'm not completely sure of that assessment. Resources include [this
+Q/A](https://ask.openstack.org/en/question/66880/start-vms-after-reboot-compute-node/)
+and the [compute node failures and maintenance
+documentation](http://docs.openstack.org/ops-guide/ops-maintenance-compute.html).
 
 *What happens to a mounted volume when its cinder storage node
 becomes unavailable?*
