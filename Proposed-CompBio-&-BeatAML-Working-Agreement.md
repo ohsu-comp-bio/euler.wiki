@@ -20,6 +20,8 @@ Possible alternatives:
     * Only VCF and MAF files will be held in exastack. 
     * Files on exastack will be synchronized with exacloud less often/more often. 
 
+House data in Exacloud Swift: Adam says yes, eventually, prioritize the portal analysis.
+
 ### Storage Phase I
 
 For intra-organization data sharing and for data sharing with exacloud-enabled BD2K users, all BeatAML data on exacloud will remain on exacloud. If a user wishes to download BeatAML data using the portal, they will download a manifest from the portal. The manifest will contain a bash script to use to `scp` the desired data down from exacloud.
