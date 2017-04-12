@@ -15,10 +15,11 @@ The exacloud raw and processed data will remain in exacloud and accessed via exi
 All data copied to the portal from exacloud will be checked (and updated as needed) once a month, to ensure synchronization of the files. 
 
 Possible alternatives:
+
 * Copy exacloud data to Swift object storage on exastack.
-    * Only processed data will be housed in exastack. 
-    * Only VCF and MAF files will be held in exastack. 
-    * Files on exastack will be synchronized with exacloud less often/more often. 
+* Only processed data will be housed in exastack. 
+* Only VCF and MAF files will be held in exastack. 
+* Files on exastack will be synchronized with exacloud less often/more often. 
 
 House data in Exacloud Swift: Adam says yes, eventually, prioritize the portal analysis.
 
@@ -46,7 +47,7 @@ As such, when a new user is given authorization to BeatAML data by the BeatAML g
 
 Specifically, BeatAML shall have one point of contact, person A, and CompBio shall have one point of contact, person B. Person A will have the ability to grant authorization to BeatAML data. When person A grants access to a new user in exacloud, they also update the list of authorized users, which notifies the person of contact in ACC/CompBio, person B. Person B then grants the new user access to the portal. The new user may then access BeatAML through exacloud or through the portal using their regular OHSU login. If for whatever reason persons A or B are unavailable, there will be secondary persons A and B who will be available for contact. 
 
-### Inter-organization access BeatAML data in the portal
+### Inter-organization access BeatAML data in the portal [OUT OF SCOPE March 2017]
 
 Assuming the answer to 'Open Question 3' is 'yes,' we require a way to additionally safely share BeatAML data outside of the organization. 
 
@@ -56,9 +57,15 @@ In order for a potential user to ask for access to BeatAML data in the data port
 
 The potential user emails Person B in CompBio, and CompBio creates a username handle for the external user. The external user may now log in to the OHSU CompBio Data Portal, but cannot view any information associated with BeatAML data. The external user must make a second request to Person B to access the BeatAML project. Person B then forwards the information of the external user to Person A, who grants access by adding the external user to the list of authorized BeatAML users. This alerts Person B to add the external user to the BeatAML project, as in the intra-organization case. Person B manually grants the external user access to the BeatAML project in the data portal. 
 
+## ANSWERED QUESTIONS MARCH 2017
+
+* Will BAML consent to sharing data with authorized users who are not affiliated with OHSU? (Use case: BD2K users)  - NO DEFERING TO GDC 
+* How is access to BeatAML data in exacloud currently managed? Can we utilize the same process? Perhaps edit it slightly, rather then create an entirely new process?  -  LEVERAGE EXISTING EMAIL BASED PROCESS
+* Who will serve person A and person B? If person A or person B leaves or goes on vacation, who will serve as secondary persons A or B? Per the open question directly above, does person A already - OUT OF SCOPE (INTRA OHSU ONLY)
+
 ## Open Questions
 * Is it an effective use of storage space to make *all* BeatAML files available through the Data Portal? Would it be sufficient to only share the processed files? Which files are the ones used most often?
 * Will BeatAML consent to allowing files in Swift to be downloaded to a local machine through the portal, assuming the downloading user has authorization to access the BAML project? (This feature does not currently exist in the portal, but we wish to implement it in the future.)
-* Will BAML consent to sharing data with authorized users who are not affiliated with OHSU? (Use case: BD2K users)
-* How is access to BeatAML data in exacloud currently managed? Can we utilize the same process? Perhaps edit it slightly, rather then create an entirely new process?
-* Who will serve person A and person B? If person A or person B leaves or goes on vacation, who will serve as secondary persons A or B? Per the open question directly above, does person A already exist?
+exist?
+
+
